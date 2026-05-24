@@ -1,0 +1,89 @@
+<html>
+
+<head>
+  <title>loge on page</title>
+</head>
+
+<body>
+  <div>
+    <!--تم استخدام فور وابي عشان لو ضغطت على  كلمة  اسم المستخدم مباشرة اقدر اكتب في حقل المخصص الو مش راح  انجبر احط ماشر الماوس في مربع  -->>
+    <!--تم كتابة required عشان  نستخدم ما يقدر يفلت الحقل هاد يكون ادخالو اخباري -->>
+    <!-- autofocusهين عشان اول ما  نفوت على الصفحة  يكون الحقل الي بدي مستخدم ينتبه او بكون عاملة عليه فوكس-->
+    <label for="username"> User name</label>
+    <input id="uername" type="text" placeholder="please input the user name " required autofocus>
+  </div>
+
+  <div>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="please input the email" required>
+  </div>
+
+  <div>
+    <label for="password">Password</label>
+    <input id="password" type="text" placeholder="please input the password" required>
+  </div>
+
+  <div>
+    <label for="date">Date</label>
+    <input id="date" type="date">
+  </div>
+
+  <div>
+    <label fot="file"> File Upload</label>
+    <input id="file" type="file" placeholder="please upload file">
+  </div>
+  <p>finish</p>
+
+  <div>
+    <label for="age">age</label>
+    <input id="age" type="range">
+  </div>
+
+  <!--radio-->>
+  <div>
+    <div>
+      <label id="1">one</label>
+      <input for="1" type="radio">
+    </div>
+    <div>
+      <label id="2">two</label>
+      <input for="2" type="radio">
+    </div>
+    <div>
+      <label id="3">three</label>
+      <input for="3" type="radio">
+    </div>
+  </div>
+  <!--checbox-->>
+  <div>
+    <div>
+      <label id="1">one</label>
+      <input for="1" type="checkbox">
+    </div>
+    <div>
+      <label id="2">two</label>
+      <input for="2" type="checkbox">
+    </div>
+    <div>
+      <label id="3">three</label>
+      <input for="3" type="checkbox">
+    </div>
+  </div>
+
+  <div>
+    <label for="num">choess number</label>
+    <select ib="num">
+      <option value="1">one</option>
+      <option value="2">two</option>
+      <option value="3">three</option>
+    </select>
+  </div>
+  <textarea name="entre the text" cols="10" rows="5"> </textarea>
+  <hr>
+
+  <input type="submit" value="save">
+  <input type="reset" value="reset">
+
+</body>
+
+</html>
